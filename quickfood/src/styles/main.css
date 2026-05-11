@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+.app-paddings {
+  padding-inline: 10.8rem !important;
+}
+
+.features-paddings {
+  padding-inline: 20rem !important;
+}
+
+.cta-paddings {
+  padding-inline: 32rem !important;
+}
+
+@media (max-width: 1280px) {
+  .app-paddings {
+    padding-inline: 7rem !important;
+  }
+
+  .features-paddings {
+    padding-inline: 13.5rem !important;
+  }
+
+  .cta-paddings {
+    padding-inline: 20rem !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-paddings {
+    padding-inline: 5rem !important;
+  }
+
+  .features-paddings {
+    padding-inline: 10rem !important;
+  }
+
+  .cta-paddings {
+    padding-inline: 13rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-paddings {
+    padding-inline: 3rem !important;
+  }
+
+  .features-paddings {
+    padding-inline: 5rem !important;
+  }
+
+  .cta-paddings {
+    padding-inline: 6rem !important;
+  }
+}
+
+@media (max-width: 426px) {
+  .app-paddings, .features-paddings, .cta-paddings {
+    padding-inline: 2rem !important;
+  }
+}
+
+@media (max-width: 376px) {
+  .app-paddings, .features-paddings, .cta-paddings {
+    padding-inline: 1rem !important;
+  }
+}
